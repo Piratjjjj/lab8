@@ -1,0 +1,143 @@
+:root {
+  --stalker-bg: #141614;
+  --stalker-panel: #1e211e;
+  --stalker-border: #333831;
+  --stalker-text: #b8bcb5;
+  --stalker-accent: #d4a017; /* Колір КПК сталкера */
+  --stalker-accent-hover: #e6b835;
+  --stalker-danger: #8f2e2e;
+  --stalker-font: 'Courier New', 'Consolas', 'Roboto Mono', monospace;
+}
+
+body {
+  background-color: var(--stalker-bg);
+  color: var(--stalker-text);
+  font-family: var(--stalker-font);
+  background-image: radial-gradient(circle at 50% 50%, #222520 0%, #141614 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Навігація */
+.navbar {
+  background-color: #0c0e0c !important;
+  border-bottom: 2px solid var(--stalker-border);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+.navbar-brand, .nav-link, .dropdown-toggle {
+  color: var(--stalker-text) !important;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.nav-link:hover, .dropdown-item:hover {
+  color: var(--stalker-accent) !important;
+}
+.dropdown-menu {
+  background-color: var(--stalker-panel);
+  border: 1px solid var(--stalker-border);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.8);
+}
+.dropdown-item { color: var(--stalker-text); }
+
+/* Картки та ліва панель */
+.card {
+  background-color: var(--stalker-panel);
+  border: 1px solid var(--stalker-border);
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.5);
+}
+.card-header {
+  background-color: #262a24;
+  border-bottom: 1px solid var(--stalker-border);
+  color: var(--stalker-accent);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.list-group-item {
+  background-color: transparent;
+  color: var(--stalker-text);
+  border-color: #2a2d28;
+}
+
+/* Форма */
+.form-label { color: var(--stalker-accent); font-size: 0.9rem; }
+.form-control {
+  background-color: #181a17;
+  border: 1px solid var(--stalker-border);
+  color: var(--stalker-text);
+}
+.form-control:focus {
+  background-color: #1d201c;
+  border-color: var(--stalker-accent);
+  box-shadow: 0 0 0 0.2rem rgba(212, 160, 23, 0.2);
+  color: var(--stalker-text);
+}
+.form-check-label { color: var(--stalker-text); }
+
+/* Кнопки */
+.btn-primary {
+  background-color: var(--stalker-accent);
+  border-color: var(--stalker-accent);
+  color: #0c0e0c;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--stalker-accent-hover);
+  border-color: var(--stalker-accent-hover);
+}
+.btn-secondary {
+  background-color: #2e332c;
+  border-color: var(--stalker-border);
+  color: var(--stalker-text);
+}
+
+/* Футер */
+footer {
+  background-color: #080a08 !important;
+  border-top: 2px solid var(--stalker-border);
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  margin-top: auto;
+}
+
+/* Ефект старого монітора/КПК */
+.container.my-4 {
+  border: 1px solid var(--stalker-border);
+  padding: 20px;
+  background: rgba(30, 33, 30, 0.6);
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  position: relative;
+}
+.container.my-4::before {
+  content: "СИСТЕМА: КПК-модуль v.4.2";
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: var(--stalker-bg);
+  padding: 0 8px;
+  color: var(--stalker-accent);
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+/* Легкий сканлайн-ефект */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.12),
+    rgba(0, 0, 0, 0.12) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.bi { color: var(--stalker-accent); }

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР8 | Інтерфейс КПК</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <!-- Іконки (можна замінити на локальну папку fonts/ за вимогою викладача) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#"><i class="bi bi-shield-shaded"></i> ЗОНА: КПК</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Карта</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Завдання</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Пошук артефактів</a></li>
+                <li><a class="dropdown-item" href="#">Торгівля</a></li>
+                <li><hr class="dropdown-divider bg-secondary"></li>
+                <li><a class="dropdown-item" href="#">Журнал радіації</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Рація</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <div class="row">
+      <aside class="col-lg-3 col-md-4 mb-4">
+        <div class="card">
+          <div class="card-header">Навігація</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><i class="bi bi-geo-alt"></i> Координати</li>
+            <li class="list-group-item"><i class="bi bi-person-badge"></i> Профіль сталкера</li>
+            <li class="list-group-item"><i class="bi bi-gear-wide"></i> Калібрування</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="col-lg-9 col-md-8">
+        <h2 class="mb-3 text-uppercase" style="color: var(--stalker-accent);">Реєстрація у групі</h2>
+        <form class="p-3 border rounded" style="border-color: var(--stalker-border) !important; background: rgba(26,28,26,0.5);">
+          <div class="mb-3">
+            <label for="userName" class="form-label">Позивний</label>
+            <input type="text" class="form-control" id="userName" placeholder="Введіть позивний">
+          </div>
+          <div class="mb-3">
+            <label for="userEmail" class="form-label">Канал зв'язку</label>
+            <input type="email" class="form-control" id="userEmail" placeholder="channel@stalker.net">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="agree">
+            <label class="form-check-label" for="agree">Підтверджую готовність до вилазки</label>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="bi bi-radioactive"></i> Активувати</button>
+          <button type="reset" class="btn btn-secondary ms-2">Скинути</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="text-center py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Лабораторна робота №8. <i class="bi bi-broadcast"></i> Зв'язок стабільний.</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
